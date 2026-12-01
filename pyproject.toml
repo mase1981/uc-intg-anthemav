@@ -31,8 +31,8 @@ classifiers = [
 ]
 
 dependencies = [
-    "ucapi-framework>=1.9.5",
-    "ucapi>=0.7.0",
+    "ucapi-framework==1.10.0",
+    "ucapi>=0.8.0",
 ]
 dynamic = ["version"]
 
